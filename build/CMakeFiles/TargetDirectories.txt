@@ -1,0 +1,3 @@
+/home/henry/Projects/personal/itchy/build/CMakeFiles/Itchy.dir
+/home/henry/Projects/personal/itchy/build/CMakeFiles/edit_cache.dir
+/home/henry/Projects/personal/itchy/build/CMakeFiles/rebuild_cache.dir
